@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: #E5E5E5;
+}
+
+/* NAVIGATION BAR */
+
+.header {
+    height: 69px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+}
+
+.header > .navbar > ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.header > .navbar > .navbar__list > li {
+    list-style: none;
+}
+
+.header > .navbar > .navbar__list > li > a {
+    padding: 30px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sign-in_button {
+    padding: 8px 24px;
+    background-color: black;
+    color: white;
+    border-radius: 32px;
+    font-weight: bold;
+}
+
+
+/* END NAVIGATION BAR */
+
+/* MAIN LANDING PAGE */
+
+.hero__bg {
+    position: absolute;
+    z-index: -1;
+    top: 1%;
+    height: 45dvw;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.hero > .container > h1 {
+    width: 25%;
+    font-size: 72px;
+    font-weight: 400;
+}
+
+.hero > .container > h1 > span {
+    font-weight: bold;
+}
+
+.hero > .container {
+    position: absolute;
+    top: 19rem;
+    left: 9rem;
+}
+
+.hero > .container > .input {
+    width: 45%;
+    padding: 10px 0;    
+    position: relative;
+    outline: none;
+    border: none;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    font-family: sans-serif;
+    top: 20px;
+}
+
+.hero > .container > .input::placeholder {
+    padding: 0 12px;
+}
+
+.hero > .container > .sign-in_button.orange {
+    position: relative;
+    right: 6.3rem;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 20%;
+    background: linear-gradient(to left, #F48743, #F35E41);
+    border: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    top: 20px;
+}
+
+.hero > .hero__img {
+    position: absolute;
+    right: 120px;
+    top: 120px;
+    width: 380px;
+    z-index: -1;
+}
+
+.footer__landing {
+    position: absolute;
+    justify-content: center;
+    bottom: 0;
+    height: 10%;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.footer__landing > .text {
+    display: flex;
+    width: 25%;
+    text-align: justify;
+    margin: 20px;
+}
+
+.footer__landing > .text > .number {
+    color: #F35E41;
+    font-size: 48px;
+    font-weight: bold;
+    padding: 0 20px;
+}
